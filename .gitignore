@@ -1,0 +1,33 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+.matplotlib/
+workshop.sqlite3
+result/
+
+# Local workshop and editor artifacts
+CODEX_CONVERSATION.md
+.idea/
+.vscode/
+
+# Frontend dependencies and generated output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.tsbuildinfo
+frontend/screenshots/
+prototypes/**/screenshots/
+
+# Unused source/reference image folders; optimized app assets live in frontend/src/assets/
+Figure/
+figure/
+fig/
+
+.env
+.env.*
+*.db
+*.sqlite*
+*.log

@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+numpy-financial
+optuna
+seaborn
+joypy
+fastapi
+uvicorn
+httpx
